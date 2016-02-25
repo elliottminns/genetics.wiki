@@ -1,5 +1,5 @@
 [Home](Home)
 
-* Problems
-  * [Hello World](Hello World)
-  * Travelling Salesman
+Problems
+* [Hello World](Hello World)
+* Travelling Salesman
