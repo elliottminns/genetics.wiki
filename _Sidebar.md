@@ -1,4 +1,4 @@
-Home
+[Home](Home)
 
 * Problems
   * [Hello World](Hello World)
