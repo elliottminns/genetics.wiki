@@ -176,3 +176,15 @@ Then run
 ```
 $ swift build && .build/debug/TS
 ```
+
+In my test it takes around ~5000 iterations to converge on an optimal solution:
+
+```
+5270: DHECIABGF - -154
+5271: DHECIABGF - -154
+5272: DHECIABGF - -154
+5273: DHECIABGF - -154
+5274: AICEDHFGB - -140
+```
+
+Not bad!
