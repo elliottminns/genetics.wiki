@@ -76,16 +76,16 @@ func ==(lhs: City, rhs: City) -> Bool {
 class Algorithm {
     
     //    1  2  3  4  5  6  7  8  9  10
-    // 1  A                    G      O
+    // 1  A                    G      
     // 2           B
-    // 3              N
-    // 4                  J    F      M
+    // 3              
+    // 4                       F      
     // 5     I
     // 6               E
-    // 7        P
-    // 8  C            K              H
+    // 7        
+    // 8  C                           H
     // 9
-    // 10         L               D
+    // 10                          D
     
     let cities = [City(x: 1, y: 1, identifier: "A"),
                   City(x: 4, y: 2, identifier: "B"),
@@ -95,14 +95,7 @@ class Algorithm {
                   City(x: 8, y: 4, identifier: "F"),
                   City(x: 8, y: 1, identifier: "G"),
                   City(x: 10, y: 8, identifier: "H"),
-                  City(x: 2, y: 5, identifier: "I"),
-                  City(x: 6, y: 4, identifier: "J"),
-                  City(x: 5, y: 8, identifier: "K"),
-                  City(x: 3, y: 10, identifier: "L"),
-                  City(x: 10, y: 4, identifier: "M"),
-                  City(x: 5, y: 3, identifier: "N"),
-                  City(x: 10, y: 1, identifier: "O"),
-                  City(x: 3, y: 7, identifier: "P"),
+                  City(x: 2, y: 5, identifier: "I")
         ]
     
     let num = [1,2,3,4,5,6,7]
